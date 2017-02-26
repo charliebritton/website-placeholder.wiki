@@ -1,4 +1,8 @@
-The following is for the `apache` and [`nginx`]() webservers.
+The following is for the [`apache`](https://github.com/charliebritton/website-placeholder/wiki/Installation/_edit#apache) and [`nginx`](https://github.com/charliebritton/website-placeholder/wiki/Installation/_edit#nginx) webservers.
+
+## Apache
+
+Tutorial coming soon.
 
 ## Nginx
 
@@ -18,4 +22,4 @@ server {
 }
 ```
 
-Finally, make sure to modify your DNS settings to point to the IP of your server (looks like `xxx.xxx.xxx.xxx`). You should also modify the firewall to allow connections at port `80`.
+Finally, make sure to modify your DNS settings to point to the IP of your server (looks like `012.345.678.910`). You should also modify the firewall to allow connections at port `80`.
