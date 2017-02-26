@@ -1,4 +1,4 @@
-The following is for the [`apache`](https://github.com/charliebritton/website-placeholder/wiki/Installation/_edit#apache) and [`nginx`](https://github.com/charliebritton/website-placeholder/wiki/Installation/_edit#nginx) webservers.
+The following is for the [`apache`](https://github.com/charliebritton/website-placeholder/wiki/Installation-on-Linux/_edit#apache) and [`nginx`](https://github.com/charliebritton/website-placeholder/wiki/Installation-on-Linux/_edit#nginx) webservers.
 
 ## Apache
 
