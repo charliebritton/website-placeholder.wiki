@@ -1,0 +1,16 @@
+To install the website-placeholder on your system, use the following command:
+`git clone https://github.com/charliebritton/website-placeholder.git /var/www/website-name/public_html`, remembering to change `website-name` to the actual folder the website's code is stored in.
+
+Then, in terminal, type `sudo nano /etc/nginx/conf.d/virtual.conf/` and enter your password, then go down to the bottom of the configuration and paste the following code, making sure to change `website-name.com` to the url of your website **NOT** including the `http://` or any `/` after.
+```
+server {
+    listen 80;
+    server_name website-name.com;
+
+    location / {
+        root var/www/website-name/public_html/;
+        index index.html index.htm;
+    }
+}```
+
+Make sure to modify your DNS settings to point to the IP of your server (looks like `xxx.xxx.xxx.xxx`).
