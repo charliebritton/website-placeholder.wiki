@@ -1,3 +1,5 @@
+## Nginx
+
 To install the website-placeholder on your system, use the following command:
 `git clone https://github.com/charliebritton/website-placeholder.git /var/www/website-name/public_html`, remembering to change `website-name` to the actual folder the website's code is stored in.
 
@@ -14,4 +16,4 @@ server {
 }
 ```
 
-Make sure to modify your DNS settings to point to the IP of your server (looks like `xxx.xxx.xxx.xxx`).
+Finally, make sure to modify your DNS settings to point to the IP of your server (looks like `xxx.xxx.xxx.xxx`). You should also modify the firewall to allow connections at port `80`.
