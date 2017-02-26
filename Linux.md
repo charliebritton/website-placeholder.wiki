@@ -1,3 +1,5 @@
+The following is for the `apache` and [`nginx`]() webservers.
+
 ## Nginx
 
 To install the website-placeholder on your system, use the following command:
