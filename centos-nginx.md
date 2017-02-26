@@ -11,6 +11,7 @@ server {
         root var/www/website-name/public_html/;
         index index.html index.htm;
     }
-}```
+}
+```
 
 Make sure to modify your DNS settings to point to the IP of your server (looks like `xxx.xxx.xxx.xxx`).
